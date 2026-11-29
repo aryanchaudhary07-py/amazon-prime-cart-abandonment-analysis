@@ -73,31 +73,7 @@ Traffic Source Findings
 2. Investigate the shopping experience for Organic Search visitors.
 3. Examine non-success shopping stages and test improvements to increase conversion.
 
-Repository Structure
 
-```text
-Amazon_Prime_Cart_Analytics/
-│
-├── 01_Raw_Data
-/[prime_cart_sessions.csv](https://github.com/user-attachments/files/35567295/prime_cart_sessions.csv)
-
-├── 02_Cleaned_Data/
-[Uploading amazon_prime_cart.csv…]()[cleaned_prime_cart.csv](https://github.com/user-attachments/files/35567327/cleaned_prime_cart.csv)
-
-
-├── 03_Python/
-[Uploading prime_cart_data_wraggling.ipynb…]()
-
-├── 04_SQL/
-[cart_sql.sql](https://github.com/user-attachments/files/35567359/cart_sql.sql)
-
-├── 05_PowerBI/
-
-├── 06_Executive_Summary/
-[PROJECT_SUMMARY.pdf](https://github.com/user-attachments/files/35567428/PROJECT_SUMMARY.pdf)
-
-└── README.md
-```
 
 Dashboard Preview
 <img width="716" height="737" alt="Screenshot 2026-11-29 143627" src="https://github.com/user-attachments/assets/3a26a317-f208-48b6-b0a0-eafe19c31b36" />
