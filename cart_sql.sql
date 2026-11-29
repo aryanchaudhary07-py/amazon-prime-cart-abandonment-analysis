@@ -65,20 +65,25 @@ order by case Drop_off_Stage
     then 1
     else 0 
     end ) As abandoned_carts,
-    round(100.0 * sum( 
-    case when Items_in_Cart > 0 
-    and Drop_off_Stage <> 'Success'
-    then 1
-    else 0 
-    end)/nullif(sum
-    (    case when Items_in_Cart > 0 
-    and Drop_off_Stage <> 'Success'
-    then 1
-    else 0 
-    end),0),2)AS cart_abandonment_rate 
+   ROUND(
+    100.0 * SUM(
+        CASE
+            WHEN Items_in_Cart > 0
+             AND Drop_off_Stage <> 'Success'
+            THEN 1 ELSE 0
+        END
+    ) /
+    NULLIF(SUM(
+        CASE
+            WHEN Items_in_Cart > 0
+            THEN 1 ELSE 0
+        END
+    ), 0),
+    2
+) AS cart_abandonment_rate
     from cart
     group by Prime_Member_Status
-    order by cart_abandonment_rate;
+    order by cart_abandonment_rate desc;
     
     -- Q4 which device has the highest cart abandonment rate - mobile, desktop or tablet?
     
