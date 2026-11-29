@@ -76,8 +76,14 @@ Traffic Source Findings
 
 
 Dashboard Preview
+
+
 <img width="716" height="737" alt="Screenshot 2026-11-29 143627" src="https://github.com/user-attachments/assets/3a26a317-f208-48b6-b0a0-eafe19c31b36" />
+
+
 Conclusion
+
+
 
 Project Limitations
 
